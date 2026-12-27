@@ -1,0 +1,40 @@
+Bausteinwelten – Version 0.3.0 – 27.12.2026
+Paket für die eigene Webseite (GitHub Pages) mit gemeinsamem Spielen über Firebase Realtime Database
+
+Inhalt
+  index.html            das Spiel (bei Updates nur diese Datei austauschen)
+  online.js             hier steht die Adresse deiner Datenbank (einmal eintragen, dann unverändert lassen)
+  firebase-regeln.json  Sicherheitsregeln zum Einfügen in Firebase
+  LIESMICH.txt          diese Datei (muss nicht hochgeladen werden)
+
+Teil A – Datenbank anlegen (Firebase, kostenloser Spark-Tarif)
+  1. console.firebase.google.com öffnen, mit einem Google-Konto anmelden, ein Projekt anlegen
+     (Name z. B. bausteinwelten; Google Analytics wird nicht gebraucht).
+  2. Im Menü links: Databases & Storage > Realtime Database > Create database.
+  3. Als Standort Europa wählen (europe-west1), als Startmodus "Locked mode".
+  4. Reiter "Rules": den gesamten Inhalt durch den Inhalt von firebase-regeln.json ersetzen, dann "Publish".
+  5. Reiter "Data": Die Adresse oben kopieren. Sie sieht so aus:
+     https://DEINPROJEKT-default-rtdb.europe-west1.firebasedatabase.app
+
+Teil B – Webseite anlegen (GitHub Pages)
+  1. Auf github.com ein kostenloses Konto anlegen.
+  2. Oben rechts "+" > New repository. Name z. B. bausteinwelten, Sichtbarkeit "Public", "Add README" an, Create repository.
+  3. online.js mit dem Editor öffnen, die Adresse aus Teil A zwischen die beiden Anführungszeichen setzen, speichern.
+  4. Im Repository: Add file > Upload files, index.html und online.js hineinziehen, "Commit changes".
+  5. Settings > Pages: bei "Source" "Deploy from a branch" wählen, Branch "main", Ordner "/ (root)", Save.
+  6. Nach einigen Minuten ist das Spiel erreichbar unter https://DEINNAME.github.io/bausteinwelten/
+
+Teil C – Gemeinsam spielen
+  1. Die Seite öffnen. Oben rechts im Startmenü steht "Online-Speicher verbunden".
+  2. "Neue Welt bauen". Im Spiel: Menü > "Einladungslink für Mitspieler kopieren" und den Link verschicken.
+  3. Wer den Link öffnet, wählt Name und Figur und tritt der Welt bei.
+
+Spiel aktualisieren
+  Neue index.html im Repository hochladen (Add file > Upload files, gleiche Datei ersetzen). online.js bleibt.
+
+Gut zu wissen
+  - Wer den Einladungslink hat, kann in der Welt bauen und auch abreißen. Den Link nur an Leute geben, denen du traust.
+  - Welten lassen sich nicht auflisten; ohne Link findet niemand deine Welt.
+  - Wer die Adresse der Webseite kennt, kann dort eigene Welten anlegen. Sie belegen Platz in deiner Datenbank.
+  - Gespeichert werden Welt, Spielername und Chat-Nachrichten. Am besten Spitznamen verwenden.
+  - Steht im Spiel "Die Datenbank lehnt das Schreiben ab", fehlen die Regeln aus Teil A, Schritt 4.
